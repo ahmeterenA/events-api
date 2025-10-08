@@ -1,0 +1,11 @@
+package com.aerenarslanoglu.eventsapi.event.dto;
+
+import java.time.LocalDateTime;
+
+public record CreateEventRequest(
+        String name,
+        LocalDateTime date,
+        String location,
+        int totalTickets
+) {
+}
